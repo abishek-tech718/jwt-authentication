@@ -1,0 +1,49 @@
+### REGISTER ADMIN
+POST http://localhost:8080/register
+Content-Type: application/json
+
+{
+  "username": "abishek",
+  "password": "1234",
+  "role": "ADMIN"
+}
+
+###
+
+### REGISTER NORMAL USER
+POST http://localhost:8080/register
+Content-Type: application/json
+
+{
+  "username": "john",
+  "password": "1111",
+  "role": "USER"
+}
+
+###
+
+### LOGIN ADMIN
+POST http://localhost:8080/login
+Content-Type: application/json
+
+{
+  "username": "abishek",
+  "password": "1234"
+}
+
+###
+
+### LOGIN USER
+POST http://localhost:8080/login
+Content-Type: application/json
+
+{
+  "username": "john",
+  "password": "1111"
+}
+
+###
+
+### GET USERS
+GET http://localhost:8080/users
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huIiwiaWF0IjoxNzc5MTAxMTg1LCJleHAiOjE3NzkxMDQ3ODV9.L-iw-TXLJnEnjyEN3jjgSqJwxW3cerrggHeZq5sBfCQ
